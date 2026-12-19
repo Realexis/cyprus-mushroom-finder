@@ -1,0 +1,2257 @@
+{
+ "title": "Cyprus Mushroom Finder — growing conditions summary",
+ "safety": "Conditions only. Never eat a wild mushroom based on this map, an app or an AI.",
+ "how_to_read": "Scores 0-100 = how good GROWING CONDITIONS are (rain, temperature, soil moisture, season for the altitude, shade) in ~2 km forest zones. It never says a mushroom is there, and never says anything about eating one. Nature reserves are closed and never listed. Confidence: high = days 0-2, medium = 3-4, low = 5+ (forecast). Picking rules: no rakes or tools; pick by hand or knife; put the leaf litter back.",
+ "emergency": "Poisoning: call 112. Cyprus Poison Centre: 1401. Do not wait for symptoms.",
+ "weather_run": "2026-12-19",
+ "generated_utc": "2026-12-19T10:11+00:00",
+ "site": "https://realexis.github.io/cyprus-mushroom-finder/",
+ "days": [
+  {
+   "date": "2026-12-19",
+   "weekday": "Saturday",
+   "confidence": "high",
+   "island": {
+    "median_score": 88,
+    "zones_70_plus": 697,
+    "zones_total": 724
+   },
+   "top_zones": [
+    {
+     "rank": 1,
+     "where": "Aksilou",
+     "spot": 294,
+     "lat": 34.8045,
+     "lon": 32.5658,
+     "score": 95,
+     "why": "Good: 111 mm rain in 30 days; 38 mm soaking rain 7-20 days ago; 11 °C average this week; soil wetter than 85% of last season.",
+     "mushroom_clock": "Soaking rain 4 days ago. Window opens in 3 days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.21,
+      "Other broadleaf": 0.79
+     },
+     "altitude_m": [
+      263,
+      403
+     ],
+     "inputs": {
+      "rain_30d_mm": 111.4,
+      "pulse_mm": 37.7,
+      "t7_mean_c": 10.8,
+      "soil_percentile": 84.5,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 1.0,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.55
+     }
+    },
+    {
+     "rank": 2,
+     "where": "4 km SW of Limnitis",
+     "spot": 392,
+     "lat": 35.1372,
+     "lon": 32.7144,
+     "score": 95,
+     "why": "Good: 33 mm soaking rain 7-20 days ago; 12 °C average this week; soil wetter than 96% of last season; 90 mm rain in 30 days.",
+     "mushroom_clock": "Soaking rain 12 days ago. Window OPEN — about 8 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.97
+     },
+     "altitude_m": [
+      82,
+      351
+     ],
+     "inputs": {
+      "rain_30d_mm": 90.1,
+      "pulse_mm": 33.5,
+      "t7_mean_c": 11.7,
+      "soil_percentile": 95.5,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 1.0,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.48
+     }
+    },
+    {
+     "rank": 3,
+     "where": "2 km SE of Agios Epiktitos",
+     "spot": 109,
+     "lat": 35.3045,
+     "lon": 33.4039,
+     "score": 95,
+     "why": "Good: 88 mm rain in 30 days; 30 mm soaking rain 7-20 days ago; 10 °C average this week; soil wetter than 94% of last season.",
+     "mushroom_clock": "Soaking rain 3 days ago. Window opens in 4 days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.94
+     },
+     "altitude_m": [
+      102,
+      509
+     ],
+     "inputs": {
+      "rain_30d_mm": 87.8,
+      "pulse_mm": 29.7,
+      "t7_mean_c": 10.4,
+      "soil_percentile": 94.4,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 1.0,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.48
+     }
+    },
+    {
+     "rank": 4,
+     "where": "Karmi",
+     "spot": 249,
+     "lat": 35.3211,
+     "lon": 33.2618,
+     "score": 95,
+     "why": "Good: 104 mm rain in 30 days; 46 mm soaking rain 7-20 days ago; soil wetter than 96% of last season; 11 °C average this week.",
+     "mushroom_clock": "Soaking rain 3 days ago. Window opens in 4 days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.73,
+      "Other broadleaf": 0.27
+     },
+     "altitude_m": [
+      73,
+      774
+     ],
+     "inputs": {
+      "rain_30d_mm": 103.9,
+      "pulse_mm": 45.8,
+      "t7_mean_c": 10.6,
+      "soil_percentile": 95.6,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 0.99,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.5
+     }
+    },
+    {
+     "rank": 5,
+     "where": "2 km N of Pelathousa",
+     "spot": 338,
+     "lat": 35.041,
+     "lon": 32.4694,
+     "score": 95,
+     "why": "Good: 111 mm rain in 30 days; 36 mm soaking rain 7-20 days ago; 12 °C average this week; soil wetter than 88% of last season.",
+     "mushroom_clock": "Soaking rain 4 days ago. Window opens in 3 days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.64,
+      "Golden oak (likely)": 0.14,
+      "Other broadleaf": 0.21
+     },
+     "altitude_m": [
+      77,
+      161
+     ],
+     "inputs": {
+      "rain_30d_mm": 111.2,
+      "pulse_mm": 35.9,
+      "t7_mean_c": 12.2,
+      "soil_percentile": 88.4,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 1.0,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.46
+     }
+    }
+   ],
+   "species": {
+    "lde": {
+     "label": "good conditions for Lactarius deliciosus (red pine mushroom) habitat",
+     "in_season": true,
+     "season": "Oct-Jan",
+     "top_zones": [
+      {
+       "where": "Aksilou",
+       "spot": 294,
+       "lat": 34.8045,
+       "lon": 32.5658,
+       "score": 95
+      },
+      {
+       "where": "4 km SW of Limnitis",
+       "spot": 392,
+       "lat": 35.1372,
+       "lon": 32.7144,
+       "score": 95
+      },
+      {
+       "where": "2 km SE of Agios Epiktitos",
+       "spot": 109,
+       "lat": 35.3045,
+       "lon": 33.4039,
+       "score": 95
+      }
+     ]
+    },
+    "lsa": {
+     "label": "good conditions for Lactarius sanguifluus (bloody milk cap) habitat",
+     "in_season": false,
+     "season": "Sep-Oct",
+     "top_zones": []
+    },
+    "rde": {
+     "label": "good conditions for Russula delica (milk-white brittlegill) habitat",
+     "in_season": false,
+     "season": "Sep-Oct",
+     "top_zones": []
+    },
+    "tca": {
+     "label": "good conditions for Tricholoma caligatum (matsutake) habitat",
+     "in_season": true,
+     "season": "Nov-Jan",
+     "top_zones": [
+      {
+       "where": "1 km W of Korakou",
+       "spot": 651,
+       "lat": 35.0373,
+       "lon": 32.8732,
+       "score": 94
+      },
+      {
+       "where": "3 km N of Ayios Nicolaos",
+       "spot": 711,
+       "lat": 34.8852,
+       "lon": 32.7647,
+       "score": 93
+      },
+      {
+       "where": "8 km NW of Kampos",
+       "spot": 407,
+       "lat": 35.0999,
+       "lon": 32.6801,
+       "score": 93
+      }
+     ]
+    },
+    "mor": {
+     "label": "good conditions for Morchella esculenta / elata (morels) habitat",
+     "in_season": false,
+     "season": "Mar-Apr",
+     "top_zones": []
+    },
+    "slu": {
+     "label": "good conditions for Suillus luteus (slippery Jack) habitat",
+     "in_season": true,
+     "season": "Oct-Jan",
+     "top_zones": [
+      {
+       "where": "Aksilou",
+       "spot": 294,
+       "lat": 34.8045,
+       "lon": 32.5658,
+       "score": 95
+      },
+      {
+       "where": "2 km SE of Agios Epiktitos",
+       "spot": 109,
+       "lat": 35.3045,
+       "lon": 33.4039,
+       "score": 95
+      },
+      {
+       "where": "Karmi",
+       "spot": 249,
+       "lat": 35.3211,
+       "lon": 33.2618,
+       "score": 95
+      }
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "Sunday",
+   "confidence": "high",
+   "island": {
+    "median_score": 88,
+    "zones_70_plus": 694,
+    "zones_total": 724
+   },
+   "top_zones": [
+    {
+     "rank": 1,
+     "where": "Aksilou",
+     "spot": 294,
+     "lat": 34.8045,
+     "lon": 32.5658,
+     "score": 95,
+     "why": "Good: 110 mm rain in 30 days; 58 mm soaking rain 7-20 days ago; 11 °C average this week; soil wetter than 83% of last season.",
+     "mushroom_clock": "Soaking rain 5 days ago. Window opens in 2 days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.21,
+      "Other broadleaf": 0.79
+     },
+     "altitude_m": [
+      263,
+      403
+     ],
+     "inputs": {
+      "rain_30d_mm": 109.8,
+      "pulse_mm": 57.6,
+      "t7_mean_c": 10.5,
+      "soil_percentile": 82.9,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 1.0,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.55
+     }
+    },
+    {
+     "rank": 2,
+     "where": "4 km SW of Limnitis",
+     "spot": 392,
+     "lat": 35.1372,
+     "lon": 32.7144,
+     "score": 95,
+     "why": "Good: 90 mm rain in 30 days; 33 mm soaking rain 7-20 days ago; 12 °C average this week; soil wetter than 95% of last season.",
+     "mushroom_clock": "Soaking rain 13 days ago. Window OPEN — about 7 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.97
+     },
+     "altitude_m": [
+      82,
+      351
+     ],
+     "inputs": {
+      "rain_30d_mm": 90.4,
+      "pulse_mm": 33.5,
+      "t7_mean_c": 11.5,
+      "soil_percentile": 95.2,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 1.0,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.48
+     }
+    },
+    {
+     "rank": 3,
+     "where": "2 km SE of Agios Epiktitos",
+     "spot": 109,
+     "lat": 35.3045,
+     "lon": 33.4039,
+     "score": 95,
+     "why": "Good: 88 mm rain in 30 days; 30 mm soaking rain 7-20 days ago; 10 °C average this week; soil wetter than 94% of last season.",
+     "mushroom_clock": "Soaking rain 4 days ago. Window opens in 3 days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.94
+     },
+     "altitude_m": [
+      102,
+      509
+     ],
+     "inputs": {
+      "rain_30d_mm": 87.7,
+      "pulse_mm": 29.6,
+      "t7_mean_c": 10.2,
+      "soil_percentile": 93.5,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 1.0,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.48
+     }
+    },
+    {
+     "rank": 4,
+     "where": "Karmi",
+     "spot": 249,
+     "lat": 35.3211,
+     "lon": 33.2618,
+     "score": 95,
+     "why": "Good: 104 mm rain in 30 days; 46 mm soaking rain 7-20 days ago; soil wetter than 94% of last season; 10 °C average this week.",
+     "mushroom_clock": "Soaking rain 4 days ago. Window opens in 3 days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.73,
+      "Other broadleaf": 0.27
+     },
+     "altitude_m": [
+      73,
+      774
+     ],
+     "inputs": {
+      "rain_30d_mm": 103.9,
+      "pulse_mm": 45.8,
+      "t7_mean_c": 10.4,
+      "soil_percentile": 94.1,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 0.99,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.5
+     }
+    },
+    {
+     "rank": 5,
+     "where": "2 km NE of Choulou",
+     "spot": 438,
+     "lat": 34.8854,
+     "lon": 32.5773,
+     "score": 95,
+     "why": "Good: 94 mm rain in 30 days; 37 mm soaking rain 7-20 days ago; 9 °C average this week; soil wetter than 88% of last season.",
+     "mushroom_clock": "Soaking rain 5 days ago. Window opens in 2 days.",
+     "trees": {
+      "Golden oak (likely)": 0.19,
+      "Other broadleaf": 0.75
+     },
+     "altitude_m": [
+      357,
+      531
+     ],
+     "inputs": {
+      "rain_30d_mm": 94.3,
+      "pulse_mm": 36.6,
+      "t7_mean_c": 8.6,
+      "soil_percentile": 88.4,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 1.0,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.47
+     }
+    }
+   ],
+   "species": {
+    "lde": {
+     "label": "good conditions for Lactarius deliciosus (red pine mushroom) habitat",
+     "in_season": true,
+     "season": "Oct-Jan",
+     "top_zones": [
+      {
+       "where": "Aksilou",
+       "spot": 294,
+       "lat": 34.8045,
+       "lon": 32.5658,
+       "score": 95
+      },
+      {
+       "where": "4 km SW of Limnitis",
+       "spot": 392,
+       "lat": 35.1372,
+       "lon": 32.7144,
+       "score": 95
+      },
+      {
+       "where": "2 km SE of Agios Epiktitos",
+       "spot": 109,
+       "lat": 35.3045,
+       "lon": 33.4039,
+       "score": 95
+      }
+     ]
+    },
+    "lsa": {
+     "label": "good conditions for Lactarius sanguifluus (bloody milk cap) habitat",
+     "in_season": false,
+     "season": "Sep-Oct",
+     "top_zones": []
+    },
+    "rde": {
+     "label": "good conditions for Russula delica (milk-white brittlegill) habitat",
+     "in_season": false,
+     "season": "Sep-Oct",
+     "top_zones": []
+    },
+    "tca": {
+     "label": "good conditions for Tricholoma caligatum (matsutake) habitat",
+     "in_season": true,
+     "season": "Nov-Jan",
+     "top_zones": [
+      {
+       "where": "1 km W of Korakou",
+       "spot": 651,
+       "lat": 35.0373,
+       "lon": 32.8732,
+       "score": 94
+      },
+      {
+       "where": "2 km E of Ayios Nicolaos",
+       "spot": 707,
+       "lat": 34.8634,
+       "lon": 32.776,
+       "score": 94
+      },
+      {
+       "where": "3 km E of Pano Panagia",
+       "spot": 434,
+       "lat": 34.9165,
+       "lon": 32.6683,
+       "score": 94
+      }
+     ]
+    },
+    "mor": {
+     "label": "good conditions for Morchella esculenta / elata (morels) habitat",
+     "in_season": false,
+     "season": "Mar-Apr",
+     "top_zones": []
+    },
+    "slu": {
+     "label": "good conditions for Suillus luteus (slippery Jack) habitat",
+     "in_season": true,
+     "season": "Oct-Jan",
+     "top_zones": [
+      {
+       "where": "Aksilou",
+       "spot": 294,
+       "lat": 34.8045,
+       "lon": 32.5658,
+       "score": 95
+      },
+      {
+       "where": "2 km SE of Agios Epiktitos",
+       "spot": 109,
+       "lat": 35.3045,
+       "lon": 33.4039,
+       "score": 95
+      },
+      {
+       "where": "4 km SW of Limnitis",
+       "spot": 392,
+       "lat": 35.1372,
+       "lon": 32.7144,
+       "score": 95
+      }
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "Monday",
+   "confidence": "high",
+   "island": {
+    "median_score": 85,
+    "zones_70_plus": 663,
+    "zones_total": 724
+   },
+   "top_zones": [
+    {
+     "rank": 1,
+     "where": "Aksilou",
+     "spot": 294,
+     "lat": 34.8045,
+     "lon": 32.5658,
+     "score": 95,
+     "why": "Good: 110 mm rain in 30 days; 58 mm soaking rain 7-20 days ago; 10 °C average this week; soil wetter than 82% of last season.",
+     "mushroom_clock": "Soaking rain 6 days ago. Window opens in 1 day.",
+     "trees": {
+      "Calabrian pine (likely)": 0.21,
+      "Other broadleaf": 0.79
+     },
+     "altitude_m": [
+      263,
+      403
+     ],
+     "inputs": {
+      "rain_30d_mm": 109.8,
+      "pulse_mm": 57.6,
+      "t7_mean_c": 10.3,
+      "soil_percentile": 82.0,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 1.0,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.55
+     }
+    },
+    {
+     "rank": 2,
+     "where": "Karmi",
+     "spot": 249,
+     "lat": 35.3211,
+     "lon": 33.2618,
+     "score": 95,
+     "why": "Good: 104 mm rain in 30 days; 31 mm soaking rain 7-20 days ago; soil wetter than 94% of last season; 10 °C average this week.",
+     "mushroom_clock": "Soaking rain 5 days ago. Window opens in 2 days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.73,
+      "Other broadleaf": 0.27
+     },
+     "altitude_m": [
+      73,
+      774
+     ],
+     "inputs": {
+      "rain_30d_mm": 103.9,
+      "pulse_mm": 31.1,
+      "t7_mean_c": 10.2,
+      "soil_percentile": 93.9,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 0.99,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.5
+     }
+    },
+    {
+     "rank": 3,
+     "where": "2 km NE of Choulou",
+     "spot": 438,
+     "lat": 34.8854,
+     "lon": 32.5773,
+     "score": 95,
+     "why": "Good: 94 mm rain in 30 days; 37 mm soaking rain 7-20 days ago; 8 °C average this week; soil wetter than 87% of last season.",
+     "mushroom_clock": "Soaking rain 6 days ago. Window opens in 1 day.",
+     "trees": {
+      "Golden oak (likely)": 0.19,
+      "Other broadleaf": 0.75
+     },
+     "altitude_m": [
+      357,
+      531
+     ],
+     "inputs": {
+      "rain_30d_mm": 94.1,
+      "pulse_mm": 36.6,
+      "t7_mean_c": 8.5,
+      "soil_percentile": 87.0,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 1.0,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.47
+     }
+    },
+    {
+     "rank": 4,
+     "where": "2 km N of Pelathousa",
+     "spot": 338,
+     "lat": 35.041,
+     "lon": 32.4694,
+     "score": 95,
+     "why": "Good: 111 mm rain in 30 days; 35 mm soaking rain 7-20 days ago; 12 °C average this week; soil wetter than 86% of last season.",
+     "mushroom_clock": "Soaking rain 6 days ago. Window opens in 1 day.",
+     "trees": {
+      "Calabrian pine (likely)": 0.64,
+      "Golden oak (likely)": 0.14,
+      "Other broadleaf": 0.21
+     },
+     "altitude_m": [
+      77,
+      161
+     ],
+     "inputs": {
+      "rain_30d_mm": 110.8,
+      "pulse_mm": 34.7,
+      "t7_mean_c": 11.9,
+      "soil_percentile": 86.0,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 1.0,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.46
+     }
+    },
+    {
+     "rank": 5,
+     "where": "2 km NE of Loutros",
+     "spot": 266,
+     "lat": 35.1712,
+     "lon": 32.7771,
+     "score": 94,
+     "why": "Good: 112 mm rain in 30 days; 32 mm soaking rain 7-20 days ago; 12 °C average this week; soil wetter than 91% of last season.",
+     "mushroom_clock": "Soaking rain 6 days ago. Window opens in 1 day.",
+     "trees": {
+      "Calabrian pine (likely)": 1.0
+     },
+     "altitude_m": [
+      69,
+      161
+     ],
+     "inputs": {
+      "rain_30d_mm": 111.7,
+      "pulse_mm": 32.1,
+      "t7_mean_c": 12.5,
+      "soil_percentile": 90.8,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 1.0,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.45
+     }
+    }
+   ],
+   "species": {
+    "lde": {
+     "label": "good conditions for Lactarius deliciosus (red pine mushroom) habitat",
+     "in_season": true,
+     "season": "Oct-Jan",
+     "top_zones": [
+      {
+       "where": "Aksilou",
+       "spot": 294,
+       "lat": 34.8045,
+       "lon": 32.5658,
+       "score": 95
+      },
+      {
+       "where": "Karmi",
+       "spot": 249,
+       "lat": 35.3211,
+       "lon": 33.2618,
+       "score": 95
+      },
+      {
+       "where": "2 km NE of Choulou",
+       "spot": 438,
+       "lat": 34.8854,
+       "lon": 32.5773,
+       "score": 95
+      }
+     ]
+    },
+    "lsa": {
+     "label": "good conditions for Lactarius sanguifluus (bloody milk cap) habitat",
+     "in_season": false,
+     "season": "Sep-Oct",
+     "top_zones": []
+    },
+    "rde": {
+     "label": "good conditions for Russula delica (milk-white brittlegill) habitat",
+     "in_season": false,
+     "season": "Sep-Oct",
+     "top_zones": []
+    },
+    "tca": {
+     "label": "good conditions for Tricholoma caligatum (matsutake) habitat",
+     "in_season": true,
+     "season": "Nov-Jan",
+     "top_zones": [
+      {
+       "where": "2 km E of Ayios Nicolaos",
+       "spot": 707,
+       "lat": 34.8634,
+       "lon": 32.776,
+       "score": 94
+      },
+      {
+       "where": "3 km E of Pano Panagia",
+       "spot": 434,
+       "lat": 34.9165,
+       "lon": 32.6683,
+       "score": 94
+      },
+      {
+       "where": "Lysos",
+       "spot": 344,
+       "lat": 34.9943,
+       "lon": 32.5206,
+       "score": 91
+      }
+     ]
+    },
+    "mor": {
+     "label": "good conditions for Morchella esculenta / elata (morels) habitat",
+     "in_season": false,
+     "season": "Mar-Apr",
+     "top_zones": []
+    },
+    "slu": {
+     "label": "good conditions for Suillus luteus (slippery Jack) habitat",
+     "in_season": true,
+     "season": "Oct-Jan",
+     "top_zones": [
+      {
+       "where": "Aksilou",
+       "spot": 294,
+       "lat": 34.8045,
+       "lon": 32.5658,
+       "score": 95
+      },
+      {
+       "where": "Karmi",
+       "spot": 249,
+       "lat": 35.3211,
+       "lon": 33.2618,
+       "score": 95
+      },
+      {
+       "where": "2 km NE of Loutros",
+       "spot": 266,
+       "lat": 35.1712,
+       "lon": 32.7771,
+       "score": 94
+      }
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "Tuesday",
+   "confidence": "medium",
+   "island": {
+    "median_score": 85,
+    "zones_70_plus": 666,
+    "zones_total": 724
+   },
+   "top_zones": [
+    {
+     "rank": 1,
+     "where": "Aksilou",
+     "spot": 294,
+     "lat": 34.8045,
+     "lon": 32.5658,
+     "score": 95,
+     "why": "Good: 110 mm rain in 30 days; 58 mm soaking rain 7-20 days ago; 10 °C average this week; soil wetter than 82% of last season.",
+     "mushroom_clock": "Soaking rain 7 days ago. Window OPEN — about 13 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.21,
+      "Other broadleaf": 0.79
+     },
+     "altitude_m": [
+      263,
+      403
+     ],
+     "inputs": {
+      "rain_30d_mm": 110.4,
+      "pulse_mm": 57.6,
+      "t7_mean_c": 10.2,
+      "soil_percentile": 81.6,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 1.0,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.55
+     }
+    },
+    {
+     "rank": 2,
+     "where": "2 km NE of Choulou",
+     "spot": 438,
+     "lat": 34.8854,
+     "lon": 32.5773,
+     "score": 95,
+     "why": "Good: 94 mm rain in 30 days; 37 mm soaking rain 7-20 days ago; 9 °C average this week; soil wetter than 87% of last season.",
+     "mushroom_clock": "Soaking rain 7 days ago. Window OPEN — about 13 more days.",
+     "trees": {
+      "Golden oak (likely)": 0.19,
+      "Other broadleaf": 0.75
+     },
+     "altitude_m": [
+      357,
+      531
+     ],
+     "inputs": {
+      "rain_30d_mm": 94.4,
+      "pulse_mm": 36.6,
+      "t7_mean_c": 8.5,
+      "soil_percentile": 87.0,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 1.0,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.47
+     }
+    },
+    {
+     "rank": 3,
+     "where": "2 km SE of Agios Epiktitos",
+     "spot": 109,
+     "lat": 35.3045,
+     "lon": 33.4039,
+     "score": 95,
+     "why": "Good: 88 mm rain in 30 days; 10 °C average this week; soil wetter than 89% of last season; 25 mm soaking rain 7-20 days ago.",
+     "mushroom_clock": "Soaking rain 6 days ago. Window opens in 1 day.",
+     "trees": {
+      "Calabrian pine (likely)": 0.94
+     },
+     "altitude_m": [
+      102,
+      509
+     ],
+     "inputs": {
+      "rain_30d_mm": 88.1,
+      "pulse_mm": 25.3,
+      "t7_mean_c": 10.0,
+      "soil_percentile": 88.8,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 0.99,
+      "temperature": 1.0,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.48
+     }
+    },
+    {
+     "rank": 4,
+     "where": "2 km N of Pelathousa",
+     "spot": 338,
+     "lat": 35.041,
+     "lon": 32.4694,
+     "score": 95,
+     "why": "Good: 111 mm rain in 30 days; 35 mm soaking rain 7-20 days ago; 12 °C average this week; soil wetter than 85% of last season.",
+     "mushroom_clock": "Soaking rain 7 days ago. Window OPEN — about 13 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.64,
+      "Golden oak (likely)": 0.14,
+      "Other broadleaf": 0.21
+     },
+     "altitude_m": [
+      77,
+      161
+     ],
+     "inputs": {
+      "rain_30d_mm": 111.1,
+      "pulse_mm": 34.7,
+      "t7_mean_c": 11.8,
+      "soil_percentile": 84.6,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 1.0,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.46
+     }
+    },
+    {
+     "rank": 5,
+     "where": "2 km NE of Loutros",
+     "spot": 266,
+     "lat": 35.1712,
+     "lon": 32.7771,
+     "score": 94,
+     "why": "Good: 112 mm rain in 30 days; 28 mm soaking rain 7-20 days ago; 12 °C average this week; soil wetter than 89% of last season.",
+     "mushroom_clock": "Soaking rain 7 days ago. Window OPEN — about 13 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 1.0
+     },
+     "altitude_m": [
+      69,
+      161
+     ],
+     "inputs": {
+      "rain_30d_mm": 112.1,
+      "pulse_mm": 28.0,
+      "t7_mean_c": 12.5,
+      "soil_percentile": 89.4,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 1.0,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.45
+     }
+    }
+   ],
+   "species": {
+    "lde": {
+     "label": "good conditions for Lactarius deliciosus (red pine mushroom) habitat",
+     "in_season": true,
+     "season": "Oct-Jan",
+     "top_zones": [
+      {
+       "where": "Aksilou",
+       "spot": 294,
+       "lat": 34.8045,
+       "lon": 32.5658,
+       "score": 95
+      },
+      {
+       "where": "2 km NE of Choulou",
+       "spot": 438,
+       "lat": 34.8854,
+       "lon": 32.5773,
+       "score": 95
+      },
+      {
+       "where": "2 km SE of Agios Epiktitos",
+       "spot": 109,
+       "lat": 35.3045,
+       "lon": 33.4039,
+       "score": 95
+      }
+     ]
+    },
+    "lsa": {
+     "label": "good conditions for Lactarius sanguifluus (bloody milk cap) habitat",
+     "in_season": false,
+     "season": "Sep-Oct",
+     "top_zones": []
+    },
+    "rde": {
+     "label": "good conditions for Russula delica (milk-white brittlegill) habitat",
+     "in_season": false,
+     "season": "Sep-Oct",
+     "top_zones": []
+    },
+    "tca": {
+     "label": "good conditions for Tricholoma caligatum (matsutake) habitat",
+     "in_season": true,
+     "season": "Nov-Jan",
+     "top_zones": [
+      {
+       "where": "5 km W of Mylikouri",
+       "spot": 448,
+       "lat": 34.9537,
+       "lon": 32.7025,
+       "score": 94
+      },
+      {
+       "where": "2 km E of Ayios Nicolaos",
+       "spot": 707,
+       "lat": 34.8634,
+       "lon": 32.776,
+       "score": 94
+      },
+      {
+       "where": "Lofou",
+       "spot": 590,
+       "lat": 34.8103,
+       "lon": 32.8835,
+       "score": 91
+      }
+     ]
+    },
+    "mor": {
+     "label": "good conditions for Morchella esculenta / elata (morels) habitat",
+     "in_season": false,
+     "season": "Mar-Apr",
+     "top_zones": []
+    },
+    "slu": {
+     "label": "good conditions for Suillus luteus (slippery Jack) habitat",
+     "in_season": true,
+     "season": "Oct-Jan",
+     "top_zones": [
+      {
+       "where": "Aksilou",
+       "spot": 294,
+       "lat": 34.8045,
+       "lon": 32.5658,
+       "score": 95
+      },
+      {
+       "where": "2 km SE of Agios Epiktitos",
+       "spot": 109,
+       "lat": 35.3045,
+       "lon": 33.4039,
+       "score": 95
+      },
+      {
+       "where": "2 km NE of Loutros",
+       "spot": 266,
+       "lat": 35.1712,
+       "lon": 32.7771,
+       "score": 94
+      }
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "Wednesday",
+   "confidence": "medium",
+   "island": {
+    "median_score": 86,
+    "zones_70_plus": 670,
+    "zones_total": 724
+   },
+   "top_zones": [
+    {
+     "rank": 1,
+     "where": "Aksilou",
+     "spot": 294,
+     "lat": 34.8045,
+     "lon": 32.5658,
+     "score": 95,
+     "why": "Good: 110 mm rain in 30 days; 58 mm soaking rain 7-20 days ago; 11 °C average this week; soil wetter than 79% of last season.",
+     "mushroom_clock": "Soaking rain 8 days ago. Window OPEN — about 12 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.21,
+      "Other broadleaf": 0.79
+     },
+     "altitude_m": [
+      263,
+      403
+     ],
+     "inputs": {
+      "rain_30d_mm": 110.4,
+      "pulse_mm": 57.6,
+      "t7_mean_c": 10.7,
+      "soil_percentile": 78.8,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 1.0,
+      "soil_moisture": 0.98,
+      "season_altitude": 1.0,
+      "shade": 0.55
+     }
+    },
+    {
+     "rank": 2,
+     "where": "1 km N of Omodos",
+     "spot": 717,
+     "lat": 34.8602,
+     "lon": 32.8043,
+     "score": 95,
+     "why": "Good: 88 mm rain in 30 days; 37 mm soaking rain 7-20 days ago; 8 °C average this week; soil wetter than 83% of last season.",
+     "mushroom_clock": "Soaking rain 8 days ago. Window OPEN — about 12 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.18,
+      "Golden oak (likely)": 0.18,
+      "Other broadleaf": 0.65
+     },
+     "altitude_m": [
+      830,
+      990
+     ],
+     "inputs": {
+      "rain_30d_mm": 87.6,
+      "pulse_mm": 37.3,
+      "t7_mean_c": 8.4,
+      "soil_percentile": 83.4,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 1.0,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.5
+     }
+    },
+    {
+     "rank": 3,
+     "where": "2 km NE of Choulou",
+     "spot": 438,
+     "lat": 34.8854,
+     "lon": 32.5773,
+     "score": 95,
+     "why": "Good: 94 mm rain in 30 days; 37 mm soaking rain 7-20 days ago; 9 °C average this week; soil wetter than 86% of last season.",
+     "mushroom_clock": "Soaking rain 8 days ago. Window OPEN — about 12 more days.",
+     "trees": {
+      "Golden oak (likely)": 0.19,
+      "Other broadleaf": 0.75
+     },
+     "altitude_m": [
+      357,
+      531
+     ],
+     "inputs": {
+      "rain_30d_mm": 94.4,
+      "pulse_mm": 36.6,
+      "t7_mean_c": 9.1,
+      "soil_percentile": 86.2,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 1.0,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.47
+     }
+    },
+    {
+     "rank": 4,
+     "where": "5 km W of Mylikouri",
+     "spot": 448,
+     "lat": 34.9537,
+     "lon": 32.7025,
+     "score": 95,
+     "why": "Good: 83 mm rain in 30 days; 32 mm soaking rain 7-20 days ago; 9 °C average this week; soil wetter than 86% of last season.",
+     "mushroom_clock": "Soaking rain 8 days ago. Window OPEN — about 12 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 1.0
+     },
+     "altitude_m": [
+      669,
+      757
+     ],
+     "inputs": {
+      "rain_30d_mm": 83.0,
+      "pulse_mm": 31.5,
+      "t7_mean_c": 8.8,
+      "soil_percentile": 86.1,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 1.0,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.47
+     }
+    },
+    {
+     "rank": 5,
+     "where": "2 km SE of Agios Epiktitos",
+     "spot": 109,
+     "lat": 35.3045,
+     "lon": 33.4039,
+     "score": 95,
+     "why": "Good: 88 mm rain in 30 days; 10 °C average this week; soil wetter than 86% of last season; 25 mm soaking rain 7-20 days ago.",
+     "mushroom_clock": "Soaking rain 7 days ago. Window OPEN — about 13 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.94
+     },
+     "altitude_m": [
+      102,
+      509
+     ],
+     "inputs": {
+      "rain_30d_mm": 88.1,
+      "pulse_mm": 25.3,
+      "t7_mean_c": 10.3,
+      "soil_percentile": 85.6,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 0.99,
+      "temperature": 1.0,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.48
+     }
+    }
+   ],
+   "species": {
+    "lde": {
+     "label": "good conditions for Lactarius deliciosus (red pine mushroom) habitat",
+     "in_season": true,
+     "season": "Oct-Jan",
+     "top_zones": [
+      {
+       "where": "Aksilou",
+       "spot": 294,
+       "lat": 34.8045,
+       "lon": 32.5658,
+       "score": 95
+      },
+      {
+       "where": "1 km N of Omodos",
+       "spot": 717,
+       "lat": 34.8602,
+       "lon": 32.8043,
+       "score": 95
+      },
+      {
+       "where": "2 km NE of Choulou",
+       "spot": 438,
+       "lat": 34.8854,
+       "lon": 32.5773,
+       "score": 95
+      }
+     ]
+    },
+    "lsa": {
+     "label": "good conditions for Lactarius sanguifluus (bloody milk cap) habitat",
+     "in_season": false,
+     "season": "Sep-Oct",
+     "top_zones": []
+    },
+    "rde": {
+     "label": "good conditions for Russula delica (milk-white brittlegill) habitat",
+     "in_season": false,
+     "season": "Sep-Oct",
+     "top_zones": []
+    },
+    "tca": {
+     "label": "good conditions for Tricholoma caligatum (matsutake) habitat",
+     "in_season": true,
+     "season": "Nov-Jan",
+     "top_zones": [
+      {
+       "where": "1 km N of Omodos",
+       "spot": 717,
+       "lat": 34.8602,
+       "lon": 32.8043,
+       "score": 95
+      },
+      {
+       "where": "5 km W of Mylikouri",
+       "spot": 448,
+       "lat": 34.9537,
+       "lon": 32.7025,
+       "score": 95
+      },
+      {
+       "where": "Lofou",
+       "spot": 590,
+       "lat": 34.8103,
+       "lon": 32.8835,
+       "score": 93
+      }
+     ]
+    },
+    "mor": {
+     "label": "good conditions for Morchella esculenta / elata (morels) habitat",
+     "in_season": false,
+     "season": "Mar-Apr",
+     "top_zones": []
+    },
+    "slu": {
+     "label": "good conditions for Suillus luteus (slippery Jack) habitat",
+     "in_season": true,
+     "season": "Oct-Jan",
+     "top_zones": [
+      {
+       "where": "Aksilou",
+       "spot": 294,
+       "lat": 34.8045,
+       "lon": 32.5658,
+       "score": 95
+      },
+      {
+       "where": "2 km E of Ayios Nicolaos",
+       "spot": 707,
+       "lat": 34.8634,
+       "lon": 32.776,
+       "score": 95
+      },
+      {
+       "where": "5 km W of Mylikouri",
+       "spot": 448,
+       "lat": 34.9537,
+       "lon": 32.7025,
+       "score": 95
+      }
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "confidence": "low",
+   "island": {
+    "median_score": 87,
+    "zones_70_plus": 681,
+    "zones_total": 724
+   },
+   "top_zones": [
+    {
+     "rank": 1,
+     "where": "4 km S of Tsakistra",
+     "spot": 387,
+     "lat": 34.9942,
+     "lon": 32.7083,
+     "score": 96,
+     "why": "Good: 9 °C average this week; soil wetter than 90% of last season; 26 mm soaking rain 7-20 days ago; 79 mm rain in 30 days; shady slopes and valleys.",
+     "mushroom_clock": "Soaking rain 10 days ago. Window OPEN — about 10 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.1,
+      "Golden oak (likely)": 0.9
+     },
+     "altitude_m": [
+      771,
+      983
+     ],
+     "inputs": {
+      "rain_30d_mm": 78.6,
+      "pulse_mm": 26.5,
+      "t7_mean_c": 8.8,
+      "soil_percentile": 89.9,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 0.98,
+      "rain_pulse": 1.0,
+      "temperature": 1.0,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.68
+     }
+    },
+    {
+     "rank": 2,
+     "where": "1 km N of Omodos",
+     "spot": 717,
+     "lat": 34.8602,
+     "lon": 32.8043,
+     "score": 95,
+     "why": "Good: 86 mm rain in 30 days; 37 mm soaking rain 7-20 days ago; 10 °C average this week; soil wetter than 80% of last season.",
+     "mushroom_clock": "Soaking rain 9 days ago. Window OPEN — about 11 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.18,
+      "Golden oak (likely)": 0.18,
+      "Other broadleaf": 0.65
+     },
+     "altitude_m": [
+      830,
+      990
+     ],
+     "inputs": {
+      "rain_30d_mm": 86.0,
+      "pulse_mm": 37.3,
+      "t7_mean_c": 9.8,
+      "soil_percentile": 79.7,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 1.0,
+      "soil_moisture": 0.99,
+      "season_altitude": 1.0,
+      "shade": 0.5
+     }
+    },
+    {
+     "rank": 3,
+     "where": "2 km NE of Choulou",
+     "spot": 438,
+     "lat": 34.8854,
+     "lon": 32.5773,
+     "score": 95,
+     "why": "Good: 93 mm rain in 30 days; 37 mm soaking rain 7-20 days ago; 11 °C average this week; soil wetter than 83% of last season.",
+     "mushroom_clock": "Soaking rain 9 days ago. Window OPEN — about 11 more days.",
+     "trees": {
+      "Golden oak (likely)": 0.19,
+      "Other broadleaf": 0.75
+     },
+     "altitude_m": [
+      357,
+      531
+     ],
+     "inputs": {
+      "rain_30d_mm": 93.4,
+      "pulse_mm": 36.6,
+      "t7_mean_c": 10.5,
+      "soil_percentile": 83.4,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 1.0,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.47
+     }
+    },
+    {
+     "rank": 4,
+     "where": "2 km N of Pelathousa",
+     "spot": 338,
+     "lat": 35.041,
+     "lon": 32.4694,
+     "score": 94,
+     "why": "Good: 110 mm rain in 30 days; 35 mm soaking rain 7-20 days ago; 13 °C average this week; soil wetter than 81% of last season.",
+     "mushroom_clock": "Soaking rain 9 days ago. Window OPEN — about 11 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.64,
+      "Golden oak (likely)": 0.14,
+      "Other broadleaf": 0.21
+     },
+     "altitude_m": [
+      77,
+      161
+     ],
+     "inputs": {
+      "rain_30d_mm": 110.4,
+      "pulse_mm": 34.7,
+      "t7_mean_c": 12.8,
+      "soil_percentile": 81.3,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 1.0,
+      "soil_moisture": 0.99,
+      "season_altitude": 1.0,
+      "shade": 0.46
+     }
+    },
+    {
+     "rank": 5,
+     "where": "1 km NW of Orga",
+     "spot": 223,
+     "lat": 35.369,
+     "lon": 33.0231,
+     "score": 94,
+     "why": "Good: 97 mm rain in 30 days; 28 mm soaking rain 7-20 days ago; 12 °C average this week; soil wetter than 84% of last season.",
+     "mushroom_clock": "Soaking rain 9 days ago. Window OPEN — about 11 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.71,
+      "Other broadleaf": 0.29
+     },
+     "altitude_m": [
+      55,
+      326
+     ],
+     "inputs": {
+      "rain_30d_mm": 96.7,
+      "pulse_mm": 28.3,
+      "t7_mean_c": 11.7,
+      "soil_percentile": 84.1,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 1.0,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.44
+     }
+    }
+   ],
+   "species": {
+    "lde": {
+     "label": "good conditions for Lactarius deliciosus (red pine mushroom) habitat",
+     "in_season": true,
+     "season": "Oct-Jan",
+     "top_zones": [
+      {
+       "where": "4 km S of Tsakistra",
+       "spot": 387,
+       "lat": 34.9942,
+       "lon": 32.7083,
+       "score": 96
+      },
+      {
+       "where": "1 km N of Omodos",
+       "spot": 717,
+       "lat": 34.8602,
+       "lon": 32.8043,
+       "score": 95
+      },
+      {
+       "where": "2 km NE of Choulou",
+       "spot": 438,
+       "lat": 34.8854,
+       "lon": 32.5773,
+       "score": 95
+      }
+     ]
+    },
+    "lsa": {
+     "label": "good conditions for Lactarius sanguifluus (bloody milk cap) habitat",
+     "in_season": false,
+     "season": "Sep-Oct",
+     "top_zones": []
+    },
+    "rde": {
+     "label": "good conditions for Russula delica (milk-white brittlegill) habitat",
+     "in_season": false,
+     "season": "Sep-Oct",
+     "top_zones": []
+    },
+    "tca": {
+     "label": "good conditions for Tricholoma caligatum (matsutake) habitat",
+     "in_season": true,
+     "season": "Nov-Jan",
+     "top_zones": [
+      {
+       "where": "4 km S of Tsakistra",
+       "spot": 387,
+       "lat": 34.9942,
+       "lon": 32.7083,
+       "score": 96
+      },
+      {
+       "where": "1 km N of Omodos",
+       "spot": 717,
+       "lat": 34.8602,
+       "lon": 32.8043,
+       "score": 95
+      },
+      {
+       "where": "2 km W of Lemithou",
+       "spot": 722,
+       "lat": 34.9443,
+       "lon": 32.7876,
+       "score": 93
+      }
+     ]
+    },
+    "mor": {
+     "label": "good conditions for Morchella esculenta / elata (morels) habitat",
+     "in_season": false,
+     "season": "Mar-Apr",
+     "top_zones": []
+    },
+    "slu": {
+     "label": "good conditions for Suillus luteus (slippery Jack) habitat",
+     "in_season": true,
+     "season": "Oct-Jan",
+     "top_zones": [
+      {
+       "where": "2 km E of Ayios Nicolaos",
+       "spot": 707,
+       "lat": 34.8634,
+       "lon": 32.776,
+       "score": 95
+      },
+      {
+       "where": "5 km W of Mylikouri",
+       "spot": 448,
+       "lat": 34.9537,
+       "lon": 32.7025,
+       "score": 95
+      },
+      {
+       "where": "1 km NW of Orga",
+       "spot": 223,
+       "lat": 35.369,
+       "lon": 33.0231,
+       "score": 94
+      }
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "Friday",
+   "confidence": "low",
+   "island": {
+    "median_score": 87,
+    "zones_70_plus": 688,
+    "zones_total": 724
+   },
+   "top_zones": [
+    {
+     "rank": 1,
+     "where": "4 km S of Tsakistra",
+     "spot": 387,
+     "lat": 34.9942,
+     "lon": 32.7083,
+     "score": 96,
+     "why": "Good: 10 °C average this week; soil wetter than 89% of last season; 26 mm soaking rain 7-20 days ago; 79 mm rain in 30 days; shady slopes and valleys.",
+     "mushroom_clock": "Soaking rain 11 days ago. Window OPEN — about 9 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.1,
+      "Golden oak (likely)": 0.9
+     },
+     "altitude_m": [
+      771,
+      983
+     ],
+     "inputs": {
+      "rain_30d_mm": 79.2,
+      "pulse_mm": 26.5,
+      "t7_mean_c": 9.8,
+      "soil_percentile": 88.6,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 0.99,
+      "rain_pulse": 1.0,
+      "temperature": 1.0,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.68
+     }
+    },
+    {
+     "rank": 2,
+     "where": "2 km NE of Choulou",
+     "spot": 438,
+     "lat": 34.8854,
+     "lon": 32.5773,
+     "score": 95,
+     "why": "Good: 94 mm rain in 30 days; 37 mm soaking rain 7-20 days ago; 11 °C average this week; soil wetter than 83% of last season.",
+     "mushroom_clock": "Soaking rain 10 days ago. Window OPEN — about 10 more days.",
+     "trees": {
+      "Golden oak (likely)": 0.19,
+      "Other broadleaf": 0.75
+     },
+     "altitude_m": [
+      357,
+      531
+     ],
+     "inputs": {
+      "rain_30d_mm": 94.0,
+      "pulse_mm": 36.6,
+      "t7_mean_c": 11.5,
+      "soil_percentile": 82.8,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 1.0,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.47
+     }
+    },
+    {
+     "rank": 3,
+     "where": "2 km SE of Agios Epiktitos",
+     "spot": 109,
+     "lat": 35.3045,
+     "lon": 33.4039,
+     "score": 95,
+     "why": "Good: 90 mm rain in 30 days; 11 °C average this week; soil wetter than 82% of last season; 25 mm soaking rain 7-20 days ago.",
+     "mushroom_clock": "Soaking rain 9 days ago. Window OPEN — about 11 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.94
+     },
+     "altitude_m": [
+      102,
+      509
+     ],
+     "inputs": {
+      "rain_30d_mm": 90.5,
+      "pulse_mm": 25.3,
+      "t7_mean_c": 11.4,
+      "soil_percentile": 82.0,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 0.99,
+      "temperature": 1.0,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.48
+     }
+    },
+    {
+     "rank": 4,
+     "where": "2 km W of Lapithos",
+     "spot": 260,
+     "lat": 35.3342,
+     "lon": 33.1481,
+     "score": 95,
+     "why": "Good: 109 mm rain in 30 days; 28 mm soaking rain 7-20 days ago; soil wetter than 92% of last season; 10 °C average this week.",
+     "mushroom_clock": "Soaking rain 10 days ago. Window OPEN — about 10 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.71,
+      "Other broadleaf": 0.29
+     },
+     "altitude_m": [
+      103,
+      886
+     ],
+     "inputs": {
+      "rain_30d_mm": 109.1,
+      "pulse_mm": 27.6,
+      "t7_mean_c": 10.1,
+      "soil_percentile": 91.9,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 1.0,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.47
+     }
+    },
+    {
+     "rank": 5,
+     "where": "1 km N of Omodos",
+     "spot": 717,
+     "lat": 34.8602,
+     "lon": 32.8043,
+     "score": 95,
+     "why": "Good: 86 mm rain in 30 days; 37 mm soaking rain 7-20 days ago; 11 °C average this week; soil wetter than 78% of last season.",
+     "mushroom_clock": "Soaking rain 10 days ago. Window OPEN — about 10 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.18,
+      "Golden oak (likely)": 0.18,
+      "Other broadleaf": 0.65
+     },
+     "altitude_m": [
+      830,
+      990
+     ],
+     "inputs": {
+      "rain_30d_mm": 86.1,
+      "pulse_mm": 37.3,
+      "t7_mean_c": 10.7,
+      "soil_percentile": 78.3,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 1.0,
+      "soil_moisture": 0.97,
+      "season_altitude": 1.0,
+      "shade": 0.5
+     }
+    }
+   ],
+   "species": {
+    "lde": {
+     "label": "good conditions for Lactarius deliciosus (red pine mushroom) habitat",
+     "in_season": true,
+     "season": "Oct-Jan",
+     "top_zones": [
+      {
+       "where": "4 km S of Tsakistra",
+       "spot": 387,
+       "lat": 34.9942,
+       "lon": 32.7083,
+       "score": 96
+      },
+      {
+       "where": "2 km NE of Choulou",
+       "spot": 438,
+       "lat": 34.8854,
+       "lon": 32.5773,
+       "score": 95
+      },
+      {
+       "where": "2 km SE of Agios Epiktitos",
+       "spot": 109,
+       "lat": 35.3045,
+       "lon": 33.4039,
+       "score": 95
+      }
+     ]
+    },
+    "lsa": {
+     "label": "good conditions for Lactarius sanguifluus (bloody milk cap) habitat",
+     "in_season": false,
+     "season": "Sep-Oct",
+     "top_zones": []
+    },
+    "rde": {
+     "label": "good conditions for Russula delica (milk-white brittlegill) habitat",
+     "in_season": false,
+     "season": "Sep-Oct",
+     "top_zones": []
+    },
+    "tca": {
+     "label": "good conditions for Tricholoma caligatum (matsutake) habitat",
+     "in_season": true,
+     "season": "Nov-Jan",
+     "top_zones": [
+      {
+       "where": "4 km S of Tsakistra",
+       "spot": 387,
+       "lat": 34.9942,
+       "lon": 32.7083,
+       "score": 96
+      },
+      {
+       "where": "1 km N of Omodos",
+       "spot": 717,
+       "lat": 34.8602,
+       "lon": 32.8043,
+       "score": 95
+      },
+      {
+       "where": "Lapithos",
+       "spot": 259,
+       "lat": 35.331,
+       "lon": 33.1766,
+       "score": 94
+      }
+     ]
+    },
+    "mor": {
+     "label": "good conditions for Morchella esculenta / elata (morels) habitat",
+     "in_season": false,
+     "season": "Mar-Apr",
+     "top_zones": []
+    },
+    "slu": {
+     "label": "good conditions for Suillus luteus (slippery Jack) habitat",
+     "in_season": true,
+     "season": "Oct-Jan",
+     "top_zones": [
+      {
+       "where": "2 km SE of Agios Epiktitos",
+       "spot": 109,
+       "lat": 35.3045,
+       "lon": 33.4039,
+       "score": 95
+      },
+      {
+       "where": "2 km W of Lapithos",
+       "spot": 260,
+       "lat": 35.3342,
+       "lon": 33.1481,
+       "score": 95
+      },
+      {
+       "where": "3 km W of Tsakistra",
+       "spot": 375,
+       "lat": 35.016,
+       "lon": 32.697,
+       "score": 94
+      }
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "weekday": "Saturday",
+   "confidence": "low",
+   "island": {
+    "median_score": 87,
+    "zones_70_plus": 689,
+    "zones_total": 724
+   },
+   "top_zones": [
+    {
+     "rank": 1,
+     "where": "4 km S of Tsakistra",
+     "spot": 387,
+     "lat": 34.9942,
+     "lon": 32.7083,
+     "score": 97,
+     "why": "Good: 81 mm rain in 30 days; 10 °C average this week; soil wetter than 89% of last season; 26 mm soaking rain 7-20 days ago; shady slopes and valleys.",
+     "mushroom_clock": "Soaking rain 12 days ago. Window OPEN — about 8 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.1,
+      "Golden oak (likely)": 0.9
+     },
+     "altitude_m": [
+      771,
+      983
+     ],
+     "inputs": {
+      "rain_30d_mm": 80.9,
+      "pulse_mm": 26.5,
+      "t7_mean_c": 9.9,
+      "soil_percentile": 89.0,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 1.0,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.68
+     }
+    },
+    {
+     "rank": 2,
+     "where": "2 km NE of Choulou",
+     "spot": 438,
+     "lat": 34.8854,
+     "lon": 32.5773,
+     "score": 95,
+     "why": "Good: 95 mm rain in 30 days; 37 mm soaking rain 7-20 days ago; 12 °C average this week; soil wetter than 83% of last season.",
+     "mushroom_clock": "Soaking rain 11 days ago. Window OPEN — about 9 more days.",
+     "trees": {
+      "Golden oak (likely)": 0.19,
+      "Other broadleaf": 0.75
+     },
+     "altitude_m": [
+      357,
+      531
+     ],
+     "inputs": {
+      "rain_30d_mm": 94.6,
+      "pulse_mm": 36.6,
+      "t7_mean_c": 11.7,
+      "soil_percentile": 82.8,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 1.0,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.47
+     }
+    },
+    {
+     "rank": 3,
+     "where": "2 km W of Lapithos",
+     "spot": 260,
+     "lat": 35.3342,
+     "lon": 33.1481,
+     "score": 95,
+     "why": "Good: 112 mm rain in 30 days; 28 mm soaking rain 7-20 days ago; soil wetter than 94% of last season; 11 °C average this week.",
+     "mushroom_clock": "Soaking rain 11 days ago. Window OPEN — about 9 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.71,
+      "Other broadleaf": 0.29
+     },
+     "altitude_m": [
+      103,
+      886
+     ],
+     "inputs": {
+      "rain_30d_mm": 111.5,
+      "pulse_mm": 27.6,
+      "t7_mean_c": 10.6,
+      "soil_percentile": 93.9,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 1.0,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.47
+     }
+    },
+    {
+     "rank": 4,
+     "where": "1 km N of Omodos",
+     "spot": 717,
+     "lat": 34.8602,
+     "lon": 32.8043,
+     "score": 95,
+     "why": "Good: 88 mm rain in 30 days; 37 mm soaking rain 7-20 days ago; 11 °C average this week; soil wetter than 79% of last season.",
+     "mushroom_clock": "Soaking rain 11 days ago. Window OPEN — about 9 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.18,
+      "Golden oak (likely)": 0.18,
+      "Other broadleaf": 0.65
+     },
+     "altitude_m": [
+      830,
+      990
+     ],
+     "inputs": {
+      "rain_30d_mm": 87.8,
+      "pulse_mm": 37.3,
+      "t7_mean_c": 10.7,
+      "soil_percentile": 79.0,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 1.0,
+      "temperature": 1.0,
+      "soil_moisture": 0.98,
+      "season_altitude": 1.0,
+      "shade": 0.5
+     }
+    },
+    {
+     "rank": 5,
+     "where": "2 km SE of Agios Epiktitos",
+     "spot": 109,
+     "lat": 35.3045,
+     "lon": 33.4039,
+     "score": 95,
+     "why": "Good: 92 mm rain in 30 days; 12 °C average this week; soil wetter than 87% of last season; 25 mm soaking rain 7-20 days ago.",
+     "mushroom_clock": "Soaking rain 10 days ago. Window OPEN — about 10 more days.",
+     "trees": {
+      "Calabrian pine (likely)": 0.94
+     },
+     "altitude_m": [
+      102,
+      509
+     ],
+     "inputs": {
+      "rain_30d_mm": 91.6,
+      "pulse_mm": 25.3,
+      "t7_mean_c": 11.9,
+      "soil_percentile": 87.1,
+      "frost_days": 0.0
+     },
+     "factors_0_to_1": {
+      "rain_total": 1.0,
+      "rain_pulse": 0.99,
+      "temperature": 1.0,
+      "soil_moisture": 1.0,
+      "season_altitude": 1.0,
+      "shade": 0.48
+     }
+    }
+   ],
+   "species": {
+    "lde": {
+     "label": "good conditions for Lactarius deliciosus (red pine mushroom) habitat",
+     "in_season": true,
+     "season": "Oct-Jan",
+     "top_zones": [
+      {
+       "where": "4 km S of Tsakistra",
+       "spot": 387,
+       "lat": 34.9942,
+       "lon": 32.7083,
+       "score": 97
+      },
+      {
+       "where": "2 km NE of Choulou",
+       "spot": 438,
+       "lat": 34.8854,
+       "lon": 32.5773,
+       "score": 95
+      },
+      {
+       "where": "2 km W of Lapithos",
+       "spot": 260,
+       "lat": 35.3342,
+       "lon": 33.1481,
+       "score": 95
+      }
+     ]
+    },
+    "lsa": {
+     "label": "good conditions for Lactarius sanguifluus (bloody milk cap) habitat",
+     "in_season": false,
+     "season": "Sep-Oct",
+     "top_zones": []
+    },
+    "rde": {
+     "label": "good conditions for Russula delica (milk-white brittlegill) habitat",
+     "in_season": false,
+     "season": "Sep-Oct",
+     "top_zones": []
+    },
+    "tca": {
+     "label": "good conditions for Tricholoma caligatum (matsutake) habitat",
+     "in_season": true,
+     "season": "Nov-Jan",
+     "top_zones": [
+      {
+       "where": "4 km S of Tsakistra",
+       "spot": 387,
+       "lat": 34.9942,
+       "lon": 32.7083,
+       "score": 97
+      },
+      {
+       "where": "1 km N of Omodos",
+       "spot": 717,
+       "lat": 34.8602,
+       "lon": 32.8043,
+       "score": 95
+      },
+      {
+       "where": "Lapithos",
+       "spot": 259,
+       "lat": 35.331,
+       "lon": 33.1766,
+       "score": 94
+      }
+     ]
+    },
+    "mor": {
+     "label": "good conditions for Morchella esculenta / elata (morels) habitat",
+     "in_season": false,
+     "season": "Mar-Apr",
+     "top_zones": []
+    },
+    "slu": {
+     "label": "good conditions for Suillus luteus (slippery Jack) habitat",
+     "in_season": true,
+     "season": "Oct-Jan",
+     "top_zones": [
+      {
+       "where": "3 km W of Tsakistra",
+       "spot": 375,
+       "lat": 35.016,
+       "lon": 32.697,
+       "score": 95
+      },
+      {
+       "where": "2 km W of Lapithos",
+       "spot": 260,
+       "lat": 35.3342,
+       "lon": 33.1481,
+       "score": 95
+      },
+      {
+       "where": "2 km SE of Agios Epiktitos",
+       "spot": 109,
+       "lat": 35.3045,
+       "lon": 33.4039,
+       "score": 95
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "species_note": "Species scores change only the habitat filter (trees, altitude) and the season window. They say 'good conditions for [species] habitat', never that the species is there. Out of season = no score."
+}
